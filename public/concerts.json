@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T21:42:18.911686+00:00",
-  "count": 678,
+  "updated_at": "2026-12-01T10:12:40.635124+00:00",
+  "count": 680,
   "sources": [
     "KKTIX",
     "拓元售票",
@@ -16235,7 +16235,7 @@
       ]
     },
     {
-      "id": "kham-2434120",
+      "id": "kham-15600847",
       "source": "寬宏售票",
       "name": "2026 SHOW MUSICAL《WILD WILD》",
       "venue_raw": "信義劇場 Legacy MAX",
@@ -16244,13 +16244,13 @@
       "city": "台北",
       "date": "2026-12-04",
       "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1F4200H_Large.JPG?v=202611300948",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H#",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H#"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H"
         }
       ]
     },
@@ -16477,26 +16477,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv0430611-2026-12-05",
-      "source": "iNDIEVOX",
-      "name": "台南午場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 映画場",
-      "venue_raw": "全美戲院A廳",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2026-12-05",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0430611_218372d9eb20daf61222b9950a7a05ff.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0430611",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0430611"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv04307bc-2026-12-05",
       "source": "iNDIEVOX",
       "name": "台南晚場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 映画場",
@@ -16513,26 +16493,6 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv04307bc"
-        }
-      ]
-    },
-    {
-      "id": "indievox-26_iv0429373-2026-12-05",
-      "source": "iNDIEVOX",
-      "name": "修齊首張個人專輯 《朋友、戀人與最糟糕的事》 發行專場",
-      "venue_raw": "Legacy Taipei",
-      "venue_id": "legacy-taipei",
-      "venue_name": "Legacy Taipei",
-      "city": "台北",
-      "date": "2026-12-05",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0429373_06ef8c1f3749a3bdd000c276c7b2823e.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0429373",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0429373"
         }
       ]
     },
@@ -16573,6 +16533,46 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv0426222"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0429373-2026-12-05",
+      "source": "iNDIEVOX",
+      "name": "修齊首張個人專輯 《朋友、戀人與最糟糕的事》 發行專場",
+      "venue_raw": "Legacy Taipei",
+      "venue_id": "legacy-taipei",
+      "venue_name": "Legacy Taipei",
+      "city": "台北",
+      "date": "2026-12-05",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0429373_06ef8c1f3749a3bdd000c276c7b2823e.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0429373",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0429373"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0430611-2026-12-05",
+      "source": "iNDIEVOX",
+      "name": "台南午場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 映画場",
+      "venue_raw": "全美戲院A廳",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2026-12-05",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0430611_218372d9eb20daf61222b9950a7a05ff.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0430611",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0430611"
         }
       ]
     },
@@ -16971,7 +16971,7 @@
       ]
     },
     {
-      "id": "kham-1247928",
+      "id": "kham-10351649",
       "source": "寬宏售票",
       "name": "三個不老擊敗之人生跑馬燈 LIVE SHOW",
       "venue_raw": "Legacy Taichung",
@@ -16980,13 +16980,13 @@
       "city": "台中",
       "date": "2026-12-11",
       "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1G67G3R_Large.JPG?v=202611251541",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R"
         }
       ]
     },
@@ -17077,22 +17077,22 @@
       ]
     },
     {
-      "id": "kktix-org-476bcfdb-2026-12-12",
+      "id": "kktix-org-7ed8da97-2026-12-12",
       "source": "KKTIX",
-      "name": "ON FIRE DAY 2026 滅火器高雄巨蛋演唱會",
+      "name": "【12/12】ON FIRE DAY 2026 滅火器高雄巨蛋演唱會",
       "venue_raw": "「啥物款浪漫的夢，啥物款人來做。」從喝著汽水到喝著啤酒，每次乾杯都有不同的事情可以分享、每次聽〈同學會〉都長大了一點、每次都在滅火器裡見到好久不見的熟面孔。 我們一起青春熱血，也一起成家立業。在不同的時空裡，因為同一個聲音而相遇，揮手跟伙伴",
       "venue_id": "kaohsiung-dome",
       "venue_name": "K-ARENA 高雄巨蛋",
       "city": "高雄",
       "date": "2026-12-12",
-      "image": "https://assets.kktix.io/upload_images/570373/_0730%E6%9B%B4%E6%96%B0__%E5%96%AE%E6%97%A5%E6%A9%AB%E5%BC%8F%E5%A4%A7%E5%AD%97_1200_630_%E5%94%AE%E7%A5%A8%E9%A0%81%E9%9D%A2%E7%94%A8_%E5%8A%A0%E5%A0%B4_medium.jpg",
-      "url": "https://kklivetw.kktix.cc/events/476bcfdb",
+      "image": "https://assets.kktix.io/upload_images/562862/%E5%96%AE%E6%97%A5%E6%A9%AB%E5%BC%8F%E5%A4%A7%E5%AD%97_1200_630_%E5%94%AE%E7%A5%A8%E9%A0%81%E9%9D%A2%E7%94%A8_medium.jpg",
+      "url": "https://kklivetw.kktix.cc/events/7ed8da97",
       "price": "",
       "ticket_links": [
         {
           "platform": "kktix",
           "name": "KKTIX",
-          "url": "https://kklivetw.kktix.cc/events/476bcfdb"
+          "url": "https://kklivetw.kktix.cc/events/7ed8da97"
         }
       ]
     },
@@ -17157,26 +17157,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv04196b4-2026-12-12",
-      "source": "iNDIEVOX",
-      "name": "Legacy Presents【2026都市女聲】：小球（莊鵑瑛）《Reset：Roots》－台北場",
-      "venue_raw": "Legacy Taipei",
-      "venue_id": "legacy-taipei",
-      "venue_name": "Legacy Taipei",
-      "city": "台北",
-      "date": "2026-12-12",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04196b4_cfeb4c3d5606f7398264dadfda66f6a2.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv04196b4",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv04196b4"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv0426486-2026-12-12",
       "source": "iNDIEVOX",
       "name": "《永遠是生誕祭有多好》鬼灯翠2026生誕祭",
@@ -17233,6 +17213,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv042231e"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04196b4-2026-12-12",
+      "source": "iNDIEVOX",
+      "name": "Legacy Presents【2026都市女聲】：小球（莊鵑瑛）《Reset：Roots》－台北場",
+      "venue_raw": "Legacy Taipei",
+      "venue_id": "legacy-taipei",
+      "venue_name": "Legacy Taipei",
+      "city": "台北",
+      "date": "2026-12-12",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04196b4_cfeb4c3d5606f7398264dadfda66f6a2.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv04196b4",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04196b4"
         }
       ]
     },
@@ -17427,26 +17427,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv0420125-2026-12-13",
-      "source": "iNDIEVOX",
-      "name": "honeydip 2026 ”Before Sunrise” 台北公演",
-      "venue_raw": "SUB",
-      "venue_id": "taipei-music-center",
-      "venue_name": "台北流行音樂中心",
-      "city": "台北",
-      "date": "2026-12-13",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0420125_45736b672d1cee368d713fafb3c010f0.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0420125",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0420125"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv0423082-2026-12-13",
       "source": "iNDIEVOX",
       "name": "周治平「有一首歌」演唱會 台北場",
@@ -17463,6 +17443,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv0423082"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0420125-2026-12-13",
+      "source": "iNDIEVOX",
+      "name": "honeydip 2026 ”Before Sunrise” 台北公演",
+      "venue_raw": "SUB",
+      "venue_id": "taipei-music-center",
+      "venue_name": "台北流行音樂中心",
+      "city": "台北",
+      "date": "2026-12-13",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0420125_45736b672d1cee368d713fafb3c010f0.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0420125",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0420125"
         }
       ]
     },
@@ -17637,6 +17637,26 @@
       ]
     },
     {
+      "id": "indievox-26_iv0428894-2026-12-18",
+      "source": "iNDIEVOX",
+      "name": "『air in hurt』 Hammer Head Shark 2nd EP “air” Release Tour in Taipei w/ SuU",
+      "venue_raw": "PIPE Live Music",
+      "venue_id": "pipe-live-music",
+      "venue_name": "PIPE Live Music",
+      "city": "台北",
+      "date": "2026-12-18",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0428894_c035838abaac477ed3dc918adc40da09.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0428894",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0428894"
+        }
+      ]
+    },
+    {
       "id": "indievox-26_iv0426384-2026-12-18",
       "source": "iNDIEVOX",
       "name": "2026愛無止盡慈善音樂會《時光旅人》",
@@ -17673,26 +17693,6 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv042611a"
-        }
-      ]
-    },
-    {
-      "id": "indievox-26_iv0428894-2026-12-18",
-      "source": "iNDIEVOX",
-      "name": "『air in hurt』 Hammer Head Shark 2nd EP “air” Release Tour in Taipei w/ SuU",
-      "venue_raw": "PIPE Live Music",
-      "venue_id": "pipe-live-music",
-      "venue_name": "PIPE Live Music",
-      "city": "台北",
-      "date": "2026-12-18",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0428894_c035838abaac477ed3dc918adc40da09.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0428894",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0428894"
         }
       ]
     },
@@ -17885,26 +17885,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv041871d-2026-12-19",
-      "source": "iNDIEVOX",
-      "name": "12.19 (Sat.)《 核子風暴NUCLEAR TEMPEST 》-輻射馬卡龍 中北巡迴 台中場",
-      "venue_raw": "迴響音樂藝文展演空間",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2026-12-19",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv041871d_9554c3918762f919e2f5f7e743de5214.png",
-      "url": "https://www.indievox.com/activity/detail/26_iv041871d",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv041871d"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv042892b-2026-12-19",
       "source": "iNDIEVOX",
       "name": "《射後不理＃ 爽就好了》Live Podcast 【Six and the Cities】 高雄場",
@@ -17945,26 +17925,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv0423232-2026-12-19",
-      "source": "iNDIEVOX",
-      "name": "人生如電——林生祥30週年演唱會 - 高雄場",
-      "venue_raw": "LIVE WAREHOUSE",
-      "venue_id": "live-warehouse",
-      "venue_name": "高雄 LIVE WAREHOUSE",
-      "city": "高雄",
-      "date": "2026-12-19",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0423232_35fe78286dc9397b454967ffcdbd532a.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0423232",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0423232"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv0428143-2026-12-19",
       "source": "iNDIEVOX",
       "name": "阿克沃 Awkward《裂縫之間》專輯發片場－台北站",
@@ -18001,6 +17961,46 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv0427650"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0423232-2026-12-19",
+      "source": "iNDIEVOX",
+      "name": "人生如電——林生祥30週年演唱會 - 高雄場",
+      "venue_raw": "LIVE WAREHOUSE",
+      "venue_id": "live-warehouse",
+      "venue_name": "高雄 LIVE WAREHOUSE",
+      "city": "高雄",
+      "date": "2026-12-19",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0423232_35fe78286dc9397b454967ffcdbd532a.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0423232",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0423232"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv041871d-2026-12-19",
+      "source": "iNDIEVOX",
+      "name": "12.19 (Sat.)《 核子風暴NUCLEAR TEMPEST 》-輻射馬卡龍 中北巡迴 台中場",
+      "venue_raw": "迴響音樂藝文展演空間",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2026-12-19",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv041871d_9554c3918762f919e2f5f7e743de5214.png",
+      "url": "https://www.indievox.com/activity/detail/26_iv041871d",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv041871d"
         }
       ]
     },
@@ -18195,6 +18195,26 @@
       ]
     },
     {
+      "id": "indievox-26_iv043344b-2026-12-20",
+      "source": "iNDIEVOX",
+      "name": "12.20 (Sun.) 黑色與深色之間Between Dark and Black",
+      "venue_raw": "迴響音樂藝文展演空間",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2026-12-20",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv043344b_b14b1fa49d3e939e5bb6c2e014d694f1.jpeg",
+      "url": "https://www.indievox.com/activity/detail/26_iv043344b",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv043344b"
+        }
+      ]
+    },
+    {
       "id": "indievox-26_iv04243d9-2026-12-20",
       "source": "iNDIEVOX",
       "name": "SHADOWS x ENTH Presents. -EAZY- WINTER 2026",
@@ -18215,26 +18235,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv04142fd-2026-12-20",
-      "source": "iNDIEVOX",
-      "name": "《尋愛未明》✦ 琉璃花𝐑𝐔𝐑𝐈𝐊𝐀 2026主催ライブ",
-      "venue_raw": "LIVE WAREHOUSE",
-      "venue_id": "live-warehouse",
-      "venue_name": "高雄 LIVE WAREHOUSE",
-      "city": "高雄",
-      "date": "2026-12-20",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04142fd_dd6f47072f2514e278655ab7b36e8195.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv04142fd",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv04142fd"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv042149b-2026-12-20",
       "source": "iNDIEVOX",
       "name": "薄暮EVENFALL 2026年度專場《暮已成舟》",
@@ -18251,6 +18251,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv042149b"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04142fd-2026-12-20",
+      "source": "iNDIEVOX",
+      "name": "《尋愛未明》✦ 琉璃花𝐑𝐔𝐑𝐈𝐊𝐀 2026主催ライブ",
+      "venue_raw": "LIVE WAREHOUSE",
+      "venue_id": "live-warehouse",
+      "venue_name": "高雄 LIVE WAREHOUSE",
+      "city": "高雄",
+      "date": "2026-12-20",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04142fd_dd6f47072f2514e278655ab7b36e8195.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv04142fd",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04142fd"
         }
       ]
     },
@@ -18321,7 +18341,7 @@
       ]
     },
     {
-      "id": "kham-15688833",
+      "id": "kham-6508302",
       "source": "寬宏售票",
       "name": "Gaudí: Back to the Origins 高第逝世百年特展",
       "venue_raw": "全台場館",
@@ -18361,26 +18381,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv0429100-2026-12-24",
-      "source": "iNDIEVOX",
-      "name": "Legacy Presents【往事微風】王中平＆江念庭《中意一曲，念念不忘》",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2026-12-24",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0429100_66426bdfa63aebf8641b9f708bfb2661.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0429100",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0429100"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv042981d-2026-12-24",
       "source": "iNDIEVOX",
       "name": "魚條《變形》——台北場",
@@ -18397,6 +18397,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv042981d"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0429100-2026-12-24",
+      "source": "iNDIEVOX",
+      "name": "Legacy Presents【往事微風】王中平＆江念庭《中意一曲，念念不忘》",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
+      "date": "2026-12-24",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0429100_66426bdfa63aebf8641b9f708bfb2661.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0429100",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0429100"
         }
       ]
     },
@@ -18443,26 +18463,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv043029a-2026-12-25",
-      "source": "iNDIEVOX",
-      "name": "Legacy Presents【往事微風】趙詠華＆于冠華",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2026-12-25",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv043029a_6c1a6c003a7433a7f4bb2a9f349ed7ad.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv043029a",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv043029a"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv04332de-2026-12-25",
       "source": "iNDIEVOX",
       "name": "Wah SUB！020 暖空氣 ; 閃閃閃閃ＸManic Sheep",
@@ -18479,6 +18479,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv04332de"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv043029a-2026-12-25",
+      "source": "iNDIEVOX",
+      "name": "Legacy Presents【往事微風】趙詠華＆于冠華",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
+      "date": "2026-12-25",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv043029a_6c1a6c003a7433a7f4bb2a9f349ed7ad.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv043029a",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv043029a"
         }
       ]
     },
@@ -18589,7 +18609,7 @@
       ]
     },
     {
-      "id": "kham-13930527",
+      "id": "kham-6854591",
       "source": "寬宏售票",
       "name": "三個不老擊敗之人生跑馬燈 LIVE SHOW",
       "venue_raw": "Legacy Taichung",
@@ -18598,33 +18618,13 @@
       "city": "台中",
       "date": "2026-12-26",
       "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1G67G3R_Large.JPG?v=202611251541",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#"
-        }
-      ]
-    },
-    {
-      "id": "indievox-26_iv042954d-2026-12-26",
-      "source": "iNDIEVOX",
-      "name": "《漂亮，祝你美好。》_YoungLee Tour 2026_台中場",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2026-12-26",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv042954d_48c582771af35ac148d1b9d85f84a752.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv042954d",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv042954d"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R"
         }
       ]
     },
@@ -18649,42 +18649,22 @@
       ]
     },
     {
-      "id": "indievox-26_iv0427755-2026-12-26",
+      "id": "indievox-26_iv042954d-2026-12-26",
       "source": "iNDIEVOX",
-      "name": "高雄場｜The Cheers Cheers 「Clove·2026 Tour」",
-      "venue_raw": "百樂門酒館",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
+      "name": "《漂亮，祝你美好。》_YoungLee Tour 2026_台中場",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
       "date": "2026-12-26",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427755_fa98a8f9675cba395c30bd2fac475fcf.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0427755",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv042954d_48c582771af35ac148d1b9d85f84a752.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv042954d",
       "price": "",
       "ticket_links": [
         {
           "platform": "indievox",
           "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0427755"
-        }
-      ]
-    },
-    {
-      "id": "indievox-26_iv0427142-2026-12-26",
-      "source": "iNDIEVOX",
-      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 臺北場",
-      "venue_raw": "臺北表演藝術中心 球劇場",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2026-12-26",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427142_ecf4240a8823271d5dfcba2816ec6569.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0427142",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0427142"
+          "url": "https://www.indievox.com/activity/detail/26_iv042954d"
         }
       ]
     },
@@ -18725,6 +18705,46 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv0421171"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0427142-2026-12-26",
+      "source": "iNDIEVOX",
+      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 臺北場",
+      "venue_raw": "臺北表演藝術中心 球劇場",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2026-12-26",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427142_ecf4240a8823271d5dfcba2816ec6569.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0427142",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0427142"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0427755-2026-12-26",
+      "source": "iNDIEVOX",
+      "name": "高雄場｜The Cheers Cheers 「Clove·2026 Tour」",
+      "venue_raw": "百樂門酒館",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2026-12-26",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427755_fa98a8f9675cba395c30bd2fac475fcf.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0427755",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0427755"
         }
       ]
     },
@@ -18903,26 +18923,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv0427142-2026-12-27",
-      "source": "iNDIEVOX",
-      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 臺北場",
-      "venue_raw": "臺北表演藝術中心 球劇場",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2026-12-27",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427142_ecf4240a8823271d5dfcba2816ec6569.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0427142",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0427142"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv0421171-2026-12-27",
       "source": "iNDIEVOX",
       "name": "國語作業簿 🎄台北歡樂耶誕城 2026",
@@ -18943,22 +18943,22 @@
       ]
     },
     {
-      "id": "indievox-26_iv0431862-2026-12-27",
+      "id": "indievox-26_iv0427142-2026-12-27",
       "source": "iNDIEVOX",
-      "name": "BUTTER RIOT presents：Right here， RIOT now Vol.2",
-      "venue_raw": "LIVE WAREHOUSE",
-      "venue_id": "live-warehouse",
-      "venue_name": "高雄 LIVE WAREHOUSE",
-      "city": "高雄",
+      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 臺北場",
+      "venue_raw": "臺北表演藝術中心 球劇場",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
       "date": "2026-12-27",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0431862_9986918ab0b27dcb0a01cd4c39cdf83c.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv0431862",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0427142_ecf4240a8823271d5dfcba2816ec6569.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0427142",
       "price": "",
       "ticket_links": [
         {
           "platform": "indievox",
           "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv0431862"
+          "url": "https://www.indievox.com/activity/detail/26_iv0427142"
         }
       ]
     },
@@ -18983,26 +18983,6 @@
       ]
     },
     {
-      "id": "indievox-26_iv04229e6-2026-12-27",
-      "source": "iNDIEVOX",
-      "name": "回聲樂團 Echo of Your Soul 靈魂的回聲 台中歲末場",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2026-12-27",
-      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04229e6_fb68694be3bc9db91613ce2659374908.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv04229e6",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv04229e6"
-        }
-      ]
-    },
-    {
       "id": "indievox-26_iv04319a6-2026-12-27",
       "source": "iNDIEVOX",
       "name": "爵犬 Joe Trane《WHO SAYS?》LIVE AT SUB 專場派對",
@@ -19019,6 +18999,46 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/26_iv04319a6"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv0431862-2026-12-27",
+      "source": "iNDIEVOX",
+      "name": "BUTTER RIOT presents：Right here， RIOT now Vol.2",
+      "venue_raw": "LIVE WAREHOUSE",
+      "venue_id": "live-warehouse",
+      "venue_name": "高雄 LIVE WAREHOUSE",
+      "city": "高雄",
+      "date": "2026-12-27",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv0431862_9986918ab0b27dcb0a01cd4c39cdf83c.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0431862",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv0431862"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04229e6-2026-12-27",
+      "source": "iNDIEVOX",
+      "name": "回聲樂團 Echo of Your Soul 靈魂的回聲 台中歲末場",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
+      "date": "2026-12-27",
+      "image": "https://indievox.static.tixcraft.com/images/activity/26_iv04229e6_fb68694be3bc9db91613ce2659374908.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv04229e6",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04229e6"
         }
       ]
     },
@@ -19175,7 +19195,7 @@
       ]
     },
     {
-      "id": "kham-2690457",
+      "id": "kham-15967981",
       "source": "寬宏售票",
       "name": "侏羅紀恐龍奇遇記 高雄站",
       "venue_raw": "全台場館",
@@ -19215,26 +19235,6 @@
       ]
     },
     {
-      "id": "indievox-27_iv0426586-2027-01-02",
-      "source": "iNDIEVOX",
-      "name": "阿克沃 Awkward《裂縫之間》專輯發片場－高雄站",
-      "venue_raw": "LIVE WAREHOUSE",
-      "venue_id": "live-warehouse",
-      "venue_name": "高雄 LIVE WAREHOUSE",
-      "city": "高雄",
-      "date": "2027-01-02",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0426586_da555bcb64d2f3fde8818ec03f5aa386.jpg",
-      "url": "https://www.indievox.com/activity/detail/27_iv0426586",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv0426586"
-        }
-      ]
-    },
-    {
       "id": "indievox-27_iv0419844-2027-01-02",
       "source": "iNDIEVOX",
       "name": "Makav真愛《真的愛了》首次專場演唱會",
@@ -19251,6 +19251,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv0419844"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv0426586-2027-01-02",
+      "source": "iNDIEVOX",
+      "name": "阿克沃 Awkward《裂縫之間》專輯發片場－高雄站",
+      "venue_raw": "LIVE WAREHOUSE",
+      "venue_id": "live-warehouse",
+      "venue_name": "高雄 LIVE WAREHOUSE",
+      "city": "高雄",
+      "date": "2027-01-02",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0426586_da555bcb64d2f3fde8818ec03f5aa386.jpg",
+      "url": "https://www.indievox.com/activity/detail/27_iv0426586",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv0426586"
         }
       ]
     },
@@ -19549,7 +19569,7 @@
       ]
     },
     {
-      "id": "kham-13740398",
+      "id": "kham-11912181",
       "source": "寬宏售票",
       "name": "IDOLiSH7 VISIBLIVE TOUR \"4WARD JOURNEY\" in TAIPEI",
       "venue_raw": "TICC 台北國際會議中心",
@@ -19565,46 +19585,6 @@
           "platform": "kham",
           "name": "寬宏售票",
           "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IUXJYR#"
-        }
-      ]
-    },
-    {
-      "id": "indievox-27_iv04272a6-2027-01-09",
-      "source": "iNDIEVOX",
-      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 高雄場",
-      "venue_raw": "高雄市文化中心 至善廳",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2027-01-09",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv04272a6_909950005a0ca6d47018e1336ae68e34.jpg",
-      "url": "https://www.indievox.com/activity/detail/27_iv04272a6",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv04272a6"
-        }
-      ]
-    },
-    {
-      "id": "indievox-27_iv043257b-2027-01-09",
-      "source": "iNDIEVOX",
-      "name": "體熊專科。Major in Body Bear【THE PATH OF DECENNIUM】10th Anniversary One Man Live",
-      "venue_raw": "SUB",
-      "venue_id": "taipei-music-center",
-      "venue_name": "台北流行音樂中心",
-      "city": "台北",
-      "date": "2027-01-09",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv043257b_91fe0a28e141bb95f3064eb26f9f9440.jpg",
-      "url": "https://www.indievox.com/activity/detail/27_iv043257b",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv043257b"
         }
       ]
     },
@@ -19645,6 +19625,46 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv0429205"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv043257b-2027-01-09",
+      "source": "iNDIEVOX",
+      "name": "體熊專科。Major in Body Bear【THE PATH OF DECENNIUM】10th Anniversary One Man Live",
+      "venue_raw": "SUB",
+      "venue_id": "taipei-music-center",
+      "venue_name": "台北流行音樂中心",
+      "city": "台北",
+      "date": "2027-01-09",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv043257b_91fe0a28e141bb95f3064eb26f9f9440.jpg",
+      "url": "https://www.indievox.com/activity/detail/27_iv043257b",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv043257b"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv04272a6-2027-01-09",
+      "source": "iNDIEVOX",
+      "name": "淺堤《沈默的鉅作》空間敘事三部曲 Part 2. 劇作｜音樂廳巡迴 — 高雄場",
+      "venue_raw": "高雄市文化中心 至善廳",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2027-01-09",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv04272a6_909950005a0ca6d47018e1336ae68e34.jpg",
+      "url": "https://www.indievox.com/activity/detail/27_iv04272a6",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv04272a6"
         }
       ]
     },
@@ -19797,7 +19817,7 @@
       ]
     },
     {
-      "id": "kham-3454986",
+      "id": "kham-6426656",
       "source": "寬宏售票",
       "name": "CRAVITY CONCERT〈SONOROUS〉IN TAIPEI",
       "venue_raw": "TICC 台北國際會議中心",
@@ -19837,26 +19857,6 @@
       ]
     },
     {
-      "id": "indievox-27_iv0431080-2027-01-10",
-      "source": "iNDIEVOX",
-      "name": "台北午場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 尾牙場",
-      "venue_raw": "小上海音樂餐廳",
-      "venue_id": null,
-      "venue_name": null,
-      "city": "",
-      "date": "2027-01-10",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0431080_973af9940d76ae557194a2ead94f372a.jpg",
-      "url": "https://www.indievox.com/activity/detail/27_iv0431080",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv0431080"
-        }
-      ]
-    },
-    {
       "id": "indievox-27_iv04311bf-2027-01-10",
       "source": "iNDIEVOX",
       "name": "台北晚場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 尾牙場",
@@ -19873,6 +19873,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv04311bf"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv0431080-2027-01-10",
+      "source": "iNDIEVOX",
+      "name": "台北午場 ✦ 庸俗救星｜歲末聯歡演唱會 ✦ 尾牙場",
+      "venue_raw": "小上海音樂餐廳",
+      "venue_id": null,
+      "venue_name": null,
+      "city": "",
+      "date": "2027-01-10",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0431080_973af9940d76ae557194a2ead94f372a.jpg",
+      "url": "https://www.indievox.com/activity/detail/27_iv0431080",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv0431080"
         }
       ]
     },
@@ -19897,26 +19917,6 @@
       ]
     },
     {
-      "id": "indievox-27_iv04297db-2027-01-10",
-      "source": "iNDIEVOX",
-      "name": "魚條《變形》——台中場",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2027-01-10",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv04297db_99806492f40e58c1e827b13af2c46e81.jpg",
-      "url": "https://www.indievox.com/activity/detail/27_iv04297db",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv04297db"
-        }
-      ]
-    },
-    {
       "id": "indievox-27_iv04287a9-2027-01-10",
       "source": "iNDIEVOX",
       "name": "東京夢幻瞪鞋樂團 Beachside Talks 台北演唱會",
@@ -19933,6 +19933,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv04287a9"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv04297db-2027-01-10",
+      "source": "iNDIEVOX",
+      "name": "魚條《變形》——台中場",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
+      "date": "2027-01-10",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv04297db_99806492f40e58c1e827b13af2c46e81.jpg",
+      "url": "https://www.indievox.com/activity/detail/27_iv04297db",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv04297db"
         }
       ]
     },
@@ -20401,7 +20421,7 @@
       ]
     },
     {
-      "id": "kham-16321518",
+      "id": "kham-11661019",
       "source": "寬宏售票",
       "name": "2027 吳申梅「BE WiTH YOU」Legacy演唱會",
       "venue_raw": "全台場館",
@@ -20769,26 +20789,6 @@
       ]
     },
     {
-      "id": "indievox-27_iv0424473-2027-01-30",
-      "source": "iNDIEVOX",
-      "name": "「FLY ＆ DIVE」bacho ＆ KOTORI LIVE in TAIWAN",
-      "venue_raw": "Legacy Taichung",
-      "venue_id": "legacy-taichung",
-      "venue_name": "Legacy Taichung",
-      "city": "台中",
-      "date": "2027-01-30",
-      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0424473_0abed7283b02c01eb740870d32296da1.JPG",
-      "url": "https://www.indievox.com/activity/detail/27_iv0424473",
-      "price": "",
-      "ticket_links": [
-        {
-          "platform": "indievox",
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv0424473"
-        }
-      ]
-    },
-    {
       "id": "indievox-27_iv042902e-2027-01-30",
       "source": "iNDIEVOX",
       "name": "白昼夢観測者 天乃絵空2027生誕祭＆1st original song release",
@@ -20805,6 +20805,26 @@
           "platform": "indievox",
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv042902e"
+        }
+      ]
+    },
+    {
+      "id": "indievox-27_iv0424473-2027-01-30",
+      "source": "iNDIEVOX",
+      "name": "「FLY ＆ DIVE」bacho ＆ KOTORI LIVE in TAIWAN",
+      "venue_raw": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "venue_name": "Legacy Taichung",
+      "city": "台中",
+      "date": "2027-01-30",
+      "image": "https://indievox.static.tixcraft.com/images/activity/27_iv0424473_0abed7283b02c01eb740870d32296da1.JPG",
+      "url": "https://www.indievox.com/activity/detail/27_iv0424473",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv0424473"
         }
       ]
     },
@@ -20853,7 +20873,7 @@
       ]
     },
     {
-      "id": "kham-10654100",
+      "id": "kham-812745",
       "source": "寬宏售票",
       "name": "2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble] IN TAIPEI",
       "venue_raw": "台北流行音樂中心",
@@ -20913,7 +20933,7 @@
       ]
     },
     {
-      "id": "kham-13110370",
+      "id": "kham-10809273",
       "source": "寬宏售票",
       "name": "2027 RBW Family Concert in Taipei",
       "venue_raw": "全台場館",
@@ -20921,14 +20941,14 @@
       "venue_name": "全台場館",
       "city": "",
       "date": "2027-02-13",
-      "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1IPU91I_Large.JPG?v=202611260932",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IPU91I",
+      "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1IPU91I_Large.JPG?v=202612011152",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IPU91I#",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IPU91I"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IPU91I#"
         }
       ]
     },
@@ -21057,7 +21077,7 @@
       ]
     },
     {
-      "id": "kham-13842057",
+      "id": "kham-7547274",
       "source": "寬宏售票",
       "name": "2027 好想好好愛周蕙 高雄巨蛋 演唱會",
       "venue_raw": "K-ARENA 高雄巨蛋",
@@ -21066,18 +21086,18 @@
       "city": "高雄",
       "date": "2027-02-27",
       "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1HHC9R0_Large.JPG?v=202611251541",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HHC9R0",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HHC9R0#",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HHC9R0"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HHC9R0#"
         }
       ]
     },
     {
-      "id": "kham-11801844",
+      "id": "kham-2772325",
       "source": "寬宏售票",
       "name": "【2/27場次】BIGBANG 2026-2027 WORLD TOUR〈 XX：COSMOS 〉IN KAOHSIUNG",
       "venue_raw": "高雄國家體育場",
@@ -21119,7 +21139,7 @@
       ]
     },
     {
-      "id": "kham-1014837",
+      "id": "kham-13201676",
       "source": "寬宏售票",
       "name": "【2/28場次】BIGBANG 2026-2027 WORLD TOUR〈 XX：COSMOS 〉IN KAOHSIUNG",
       "venue_raw": "高雄國家體育場",
@@ -21161,7 +21181,7 @@
       ]
     },
     {
-      "id": "kham-5630933",
+      "id": "kham-9834273",
       "source": "寬宏售票",
       "name": "侏羅紀恐龍奇遇記 高雄站",
       "venue_raw": "全台場館",
@@ -21221,6 +21241,26 @@
           "platform": "ticketplus",
           "name": "遠大售票",
           "url": "https://ticketplus.com.tw/activity/427165df32e22b97075198104bbe0e7e"
+        }
+      ]
+    },
+    {
+      "id": "kktix-org-thehouseofww-2027-03-27",
+      "source": "KKTIX",
+      "name": "THE HOUSE OF 溫蒂漫步 Wendy Wander 2026-2027 ASIA TOUR IN TAIPEI",
+      "venue_raw": "台北流行音樂中心 表演廳",
+      "venue_id": "taipei-music-center",
+      "venue_name": "台北流行音樂中心",
+      "city": "台北",
+      "date": "2027-03-27",
+      "image": "https://assets.kktix.io/upload_images/598336/02642a440efde6d6_medium.jpg",
+      "url": "https://kklivetw.kktix.cc/events/thehouseofww",
+      "price": "",
+      "ticket_links": [
+        {
+          "platform": "kktix",
+          "name": "KKTIX",
+          "url": "https://kklivetw.kktix.cc/events/thehouseofww"
         }
       ]
     },
@@ -21335,7 +21375,7 @@
       ]
     },
     {
-      "id": "kham-11398459",
+      "id": "kham-11340890",
       "source": "寬宏售票",
       "name": "Gaudí: Back to the Origins 高第逝世百年特展",
       "venue_raw": "全台場館",
@@ -21741,7 +21781,7 @@
       ]
     },
     {
-      "id": "kham-16379013",
+      "id": "kham-9693927",
       "source": "寬宏售票",
       "name": "AiNA THE END 巡迴演唱會-台北站 AiNA THE END LIVE TOUR 2027 in TAIPEI",
       "venue_raw": "TICC 台北國際會議中心",
@@ -21750,13 +21790,13 @@
       "city": "台北",
       "date": "2027-10-16",
       "image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1HVN53S_Large.JPG?v=202611251541",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HVN53S",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HVN53S#",
       "price": "",
       "ticket_links": [
         {
           "platform": "kham",
           "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HVN53S"
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HVN53S#"
         }
       ]
     },
