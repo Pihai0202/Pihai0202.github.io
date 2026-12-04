@@ -1,30 +1,155 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T09:56:47.928008+00:00",
-  "count": 1,
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T07:04:13.505688+00:00",
+  "count": 6,
   "cards": [
     {
-      "id": "ticketplus-c396233c5b4469b9ec7e611857e6cc1f-a3bf6f34bde031a38d94bae675a8e52d",
+      "id": "tixcraft-26_domijd-2026-12-04",
+      "subtitle": "拓元售票",
+      "source_badge": "",
+      "title": "DOMi ＆ JD BECK - WHO ASKED? Tour",
+      "venue": "Clapper Studio",
+      "venue_id": "clapper-studio",
+      "city": "台北",
+      "category": "concert",
+      "background_image": "https://static.tixcraft.com/images/activity/26_domijd_4ed03843133338ba8e596ce380d6bc88.jpg",
+      "url": "https://tixcraft.com/activity/detail/26_domijd",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "04",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "tixcraft",
+          "name": "拓元售票",
+          "url": "https://tixcraft.com/activity/detail/26_domijd"
+        }
+      ]
+    },
+    {
+      "id": "kham-11364342",
+      "subtitle": "寬宏售票",
+      "source_badge": "",
+      "title": "2026 SHOW MUSICAL《WILD WILD》",
+      "venue": "信義劇場 Legacy MAX",
+      "venue_id": "legacy-max",
+      "city": "台北",
+      "category": "concert",
+      "background_image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1F4200H_Large.JPG?v=202612031113",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "04",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "kham",
+          "name": "寬宏售票",
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F4200H"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04320d9-2026-12-04",
+      "subtitle": "iNDIEVOX",
+      "source_badge": "",
+      "title": "12.4 (Fri.) DISORDER LIVE ＃27：伍貳柒FivEToSeVen、無所畏 Wu Soul Way、茜茜溱妮QIANQIAN JENNIE",
+      "venue": "迴響音樂藝文展演空間",
+      "venue_id": "",
+      "city": "",
+      "category": "concert",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv04320d9_240fcd7ed578ba39a12bb04fb46bc075.jpeg",
+      "url": "https://www.indievox.com/activity/detail/26_iv04320d9",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "04",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04320d9"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04253bf-2026-12-04",
+      "subtitle": "iNDIEVOX",
+      "source_badge": "",
+      "title": "BK 2026 台北專場-【還是會想念】",
+      "venue": "Legacy Taipei",
+      "venue_id": "legacy-taipei",
+      "city": "台北",
+      "category": "concert",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv04253bf_fe9deb3162978f27b1e7b152e7f6dc88.png",
+      "url": "https://www.indievox.com/activity/detail/26_iv04253bf",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "04",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04253bf"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv04139b2-2026-12-04",
+      "subtitle": "iNDIEVOX",
+      "source_badge": "",
+      "title": "格式塔少女 Gestalt Girl 「働くこと、休むこと。」專輯發片巡迴 - 高雄場",
+      "venue": "高雄 LIVE WAREHOUSE",
+      "venue_id": "live-warehouse",
+      "city": "高雄",
+      "category": "concert",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv04139b2_4db8f8a254ef054b2906ff11035b4b7d.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv04139b2",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "04",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv04139b2"
+        }
+      ]
+    },
+    {
+      "id": "ticketplus-0c0976af0f1190a974414e2fa18c8d6f-d2a8de6cace8260919a11fd8b84c2afa",
       "subtitle": "遠大售票",
       "source_badge": "",
-      "title": "春之子：雷擎 女巫店專場演出",
+      "title": "有待商榷《一起交白卷》",
       "venue": "女巫店",
       "venue_id": "witch-house",
       "city": "台北",
       "category": "concert",
-      "background_image": "https://static.ticketplus.com.tw/event/c396233c5b4469b9ec7e611857e6cc1f/picBigHomeThumbnail_1793086642042.jpeg",
-      "url": "https://ticketplus.com.tw/activity/c396233c5b4469b9ec7e611857e6cc1f",
+      "background_image": "https://static.ticketplus.com.tw/event/0c0976af0f1190a974414e2fa18c8d6f/picBigHomeThumbnail_1791449574925.jpeg",
+      "url": "https://ticketplus.com.tw/activity/0c0976af0f1190a974414e2fa18c8d6f",
       "stub": {
         "badge_text": "今天",
         "is_today": true,
-        "day": "03",
+        "day": "04",
         "year_month": "2026.12"
       },
       "ticket_links": [
         {
           "platform": "ticketplus",
           "name": "遠大售票",
-          "url": "https://ticketplus.com.tw/activity/c396233c5b4469b9ec7e611857e6cc1f"
+          "url": "https://ticketplus.com.tw/activity/0c0976af0f1190a974414e2fa18c8d6f"
         }
       ]
     }
