@@ -1,0 +1,6 @@
+# Ignore non-Vercel backend, mobile, and binary files
+api/
+android/
+functions/
+scripts/
+*.apk
