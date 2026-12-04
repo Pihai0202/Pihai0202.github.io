@@ -606,8 +606,8 @@ export function Wrapped2026Modal({
                     <SparklesIcon size="0.95em" />
                     <span>
                       {isZh
-                        ? `兩週限定 · 開放至 ${windowStatus.endLabel}（剩 ${windowStatus.remainingDays} 天）`
-                        : `2-Week Special · Until ${windowStatus.endLabel} (${windowStatus.remainingDays}d left)`}
+                        ? `期間限定 · 開放至 ${windowStatus.endLabel}（剩 ${windowStatus.remainingDays} 天）`
+                        : `Limited Time · Until ${windowStatus.endLabel} (${windowStatus.remainingDays}d left)`}
                     </span>
                   </div>
 

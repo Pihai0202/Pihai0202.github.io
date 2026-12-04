@@ -472,8 +472,8 @@ export function ProfilePage({
               <SparklesIcon size="0.95em" />
               <span>
                 {lang === 'zh-TW'
-                  ? `兩週限定 · 開放至 ${wrappedStatus.endLabel}（剩餘 ${wrappedStatus.remainingDays} 天）`
-                  : `2-Week Special · Until ${wrappedStatus.endLabel} (${wrappedStatus.remainingDays}d left)`}
+                  ? `期間限定 · 開放至 ${wrappedStatus.endLabel}（剩餘 ${wrappedStatus.remainingDays} 天）`
+                  : `Limited Time · Until ${wrappedStatus.endLabel} (${wrappedStatus.remainingDays}d left)`}
               </span>
             </span>
             <h3 className="profile-wrapped-title">

@@ -3015,7 +3015,7 @@ export function AdminDashboard({
                 <div className="admin-panel-header">
                   <h3>
                     <SparklesIcon size="1em" style={{ color: '#b8ff29' }} />
-                    <span>2026 Concert Wrapped 兩週限時活動設定</span>
+                    <span>2026 Concert Wrapped 期間限定活動設定</span>
                   </h3>
                   <label style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer', fontWeight: 700 }}>
                     <input

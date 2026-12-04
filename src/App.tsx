@@ -2934,7 +2934,7 @@ function App() {
               onClick={() => setIsWrappedModalOpen(true)}
               title={
                 lang === 'zh-TW'
-                  ? `2026 年度追星回顧 · 兩週限定至 ${wrappedStatus.endLabel}`
+                  ? `2026 年度追星回顧 · 期間限定至 ${wrappedStatus.endLabel}`
                   : `2026 Concert Wrapped · Until ${wrappedStatus.endLabel}`
               }
             >
