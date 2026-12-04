@@ -83,6 +83,7 @@ import type { SpotifyItem } from '../types'
 import { parseSpotifyEmbedUrl, getSpotifyToken, normalizeSpotifyResults } from '../App'
 import { SafeIframe } from './SafeIframe'
 import { isAdminUser } from '../constants/adminConfig'
+import { isConcertIn2026, type WrappedWindowStatus } from '../utils/wrapped2026'
 
 interface ProfilePageProps {
   user: { nickname: string; email?: string; avatarUrl?: string; spotifyUrl?: string }
@@ -95,6 +96,8 @@ interface ProfilePageProps {
   onBack: () => void
   onOpenConcertDetail: (id: string) => void
   onOpenAdmin?: () => void
+  onOpenWrapped?: () => void
+  wrappedStatus?: WrappedWindowStatus
 }
 
 interface UserReview {
@@ -117,7 +120,9 @@ export function ProfilePage({
   onLogout,
   onBack,
   onOpenConcertDetail,
-  onOpenAdmin
+  onOpenAdmin,
+  onOpenWrapped,
+  wrappedStatus
 }: ProfilePageProps) {
   const { t, lang } = useTranslation()
   const [isEditingName, setIsEditingName] = useState(false)
@@ -455,6 +460,44 @@ export function ProfilePage({
           {t('logout')}
         </button>
       </div>
+
+      {wrappedStatus?.isActive && onOpenWrapped && (
+        <button
+          type="button"
+          className="profile-wrapped-banner"
+          onClick={onOpenWrapped}
+        >
+          <div className="profile-wrapped-banner-left">
+            <span className="profile-wrapped-pill">
+              <SparklesIcon size="0.95em" />
+              <span>
+                {lang === 'zh-TW'
+                  ? `兩週限定 · 開放至 ${wrappedStatus.endLabel}（剩餘 ${wrappedStatus.remainingDays} 天）`
+                  : `2-Week Special · Until ${wrappedStatus.endLabel} (${wrappedStatus.remainingDays}d left)`}
+              </span>
+            </span>
+            <h3 className="profile-wrapped-title">
+              {lang === 'zh-TW' ? '你的 2026 追星年度回顧已出爐！' : 'Your 2026 Concert Wrapped is Ready!'}
+            </h3>
+            <p className="profile-wrapped-desc">
+              {(() => {
+                const count2026 = concerts.filter(isConcertIn2026).length
+                if (count2026 > 0) {
+                  return lang === 'zh-TW'
+                    ? `根據你今年記錄的 ${count2026} 場演出，為你生成專屬年度故事、台灣足跡與限動分享圖`
+                    : `Based on your ${count2026} logged shows in 2026 — explore your story, Taiwan map & shareable card`
+                }
+                return lang === 'zh-TW'
+                  ? '補登 2026 演唱會紀錄或直接預覽範例，解鎖你的專屬追星人格與限動海報'
+                  : 'Log your 2026 shows or try the interactive preview to unlock your concert persona'
+              })()}
+            </p>
+          </div>
+          <span className="profile-wrapped-cta">
+            {lang === 'zh-TW' ? '立即開啟 →' : 'Open Now →'}
+          </span>
+        </button>
+      )}
 
       <div className="profile-layout-grid">
         {/* 左側：個人名片與統計資料 */}

@@ -67,6 +67,11 @@ import {
   ClipboardIcon
 } from './SvgIcon'
 import './AdminDashboard.css'
+import {
+  DEFAULT_WRAPPED_START,
+  DEFAULT_WRAPPED_END,
+  getWrappedWindowStatus
+} from '../utils/wrapped2026'
 
 interface AdminDashboardProps {
   currentUser: { nickname: string; email?: string; avatarUrl?: string } | null
@@ -76,6 +81,7 @@ interface AdminDashboardProps {
   remoteUpdatedAt: string | null
   onBack: () => void
   onShowToast?: (msg: string, type?: 'success' | 'error' | 'info') => void
+  onOpenWrapped?: () => void
 }
 
 interface TicketCommentDoc {
@@ -161,7 +167,8 @@ export function AdminDashboard({
   remoteConcerts,
   remoteUpdatedAt,
   onBack,
-  onShowToast
+  onShowToast,
+  onOpenWrapped
 }: AdminDashboardProps) {
   const [activeTab, setActiveTab] = useState<
     'overview' | 'moderation' | 'venues' | 'events' | 'system'
@@ -178,7 +185,10 @@ export function AdminDashboard({
     announcementType: 'info',
     announcementLink: '',
     announcementLinkText: '',
-    customSuspensions: []
+    customSuspensions: [],
+    wrappedEnabled: true,
+    wrappedStartAt: DEFAULT_WRAPPED_START,
+    wrappedEndAt: DEFAULT_WRAPPED_END
   })
 
   // Listen to ALL reviews (including hidden ones for admin moderation)
@@ -272,6 +282,9 @@ export function AdminDashboard({
             announcementLinkText: d.announcementLinkText || '',
             customSuspensions: Array.isArray(d.customSuspensions) ? d.customSuspensions : [],
             adminEmails: Array.isArray(d.adminEmails) ? d.adminEmails : [],
+            wrappedEnabled: d.wrappedEnabled !== false,
+            wrappedStartAt: d.wrappedStartAt || DEFAULT_WRAPPED_START,
+            wrappedEndAt: d.wrappedEndAt || DEFAULT_WRAPPED_END,
             updatedAt: d.updatedAt,
             updatedBy: d.updatedBy
           })
@@ -2995,6 +3008,100 @@ export function AdminDashboard({
                     <span>{isSavingConfig ? '儲存中...' : '儲存並立即發布全站設定'}</span>
                   </button>
                 </div>
+              </div>
+
+              {/* 2026 Concert Wrapped 2-Week Campaign Config */}
+              <div className="admin-mod-item">
+                <div className="admin-panel-header">
+                  <h3>
+                    <SparklesIcon size="1em" style={{ color: '#b8ff29' }} />
+                    <span>2026 Concert Wrapped 兩週限時活動設定</span>
+                  </h3>
+                  <label style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer', fontWeight: 700 }}>
+                    <input
+                      type="checkbox"
+                      checked={systemConfig.wrappedEnabled !== false}
+                      onChange={(e) =>
+                        setSystemConfig({ ...systemConfig, wrappedEnabled: e.target.checked })
+                      }
+                      style={{ width: '16px', height: '16px' }}
+                    />
+                    <span>{systemConfig.wrappedEnabled !== false ? '已開啟活動' : '手動關閉'}</span>
+                  </label>
+                </div>
+
+                {(() => {
+                  const status = getWrappedWindowStatus(systemConfig)
+                  const startDateVal = (systemConfig.wrappedStartAt || DEFAULT_WRAPPED_START).slice(0, 10)
+                  const endDateVal = (systemConfig.wrappedEndAt || DEFAULT_WRAPPED_END).slice(0, 10)
+                  return (
+                    <>
+                      <p style={{ fontSize: '0.82rem', color: 'var(--muted)', marginBottom: '0.85rem' }}>
+                        預設於網站上開放兩週（2026-12-04 ～ 2026-12-18），到期後前台入口將自動隱藏。目前狀態：
+                        <strong style={{ color: status.isActive ? '#b8ff29' : '#f59e0b', marginLeft: '6px' }}>
+                          {status.isActive
+                            ? `開放中（剩餘 ${status.remainingDays} 天，至 ${status.endLabel}）`
+                            : status.isBeforeStart
+                              ? '尚未開始'
+                              : status.isAfterEnd
+                                ? '已結束並自動下架'
+                                : '已手動關閉'}
+                        </strong>
+                      </p>
+
+                      <div className="admin-venue-form-grid">
+                        <div className="admin-form-field">
+                          <label>活動開始日期</label>
+                          <input
+                            type="date"
+                            value={startDateVal}
+                            onChange={(e) =>
+                              setSystemConfig({
+                                ...systemConfig,
+                                wrappedStartAt: `${e.target.value}T00:00:00+08:00`
+                              })
+                            }
+                          />
+                        </div>
+                        <div className="admin-form-field">
+                          <label>活動結束日期（當日 23:59 自動下架）</label>
+                          <input
+                            type="date"
+                            value={endDateVal}
+                            onChange={(e) =>
+                              setSystemConfig({
+                                ...systemConfig,
+                                wrappedEndAt: `${e.target.value}T23:59:59+08:00`
+                              })
+                            }
+                          />
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginTop: '0.9rem' }}>
+                        <button
+                          type="button"
+                          className="admin-action-btn primary"
+                          onClick={handleSaveSystemConfig}
+                          disabled={isSavingConfig}
+                        >
+                          <CheckIcon size="0.95em" />
+                          <span>{isSavingConfig ? '儲存中...' : '儲存 Wrapped 檔期設定'}</span>
+                        </button>
+                        {onOpenWrapped && (
+                          <button
+                            type="button"
+                            className="admin-action-btn"
+                            onClick={onOpenWrapped}
+                          >
+                            <SparklesIcon size="0.95em" />
+                            <span>立即預覽 2026 Wrapped</span>
+                          </button>
+                        )}
+                      </div>
+                    </>
+                  )
+                })()}
               </div>
 
               {/* Manual Suspension Overrides & Scraper Trigger */}

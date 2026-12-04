@@ -219,6 +219,9 @@ export interface SystemConfig {
   adminEmails?: string[]
   announcementUpdatedAt?: string
   suspensionUpdatedAt?: string
+  wrappedEnabled?: boolean
+  wrappedStartAt?: string
+  wrappedEndAt?: string
   updatedAt?: string
   updatedBy?: string
 

@@ -32,6 +32,8 @@ import { isAdminUser, setDynamicAdminEmails } from './constants/adminConfig'
 const AdminDashboard = lazy(() => import('./components/AdminDashboard'))
 import { TransitInfoBoard } from './components/TransitInfoBoard'
 import { GuideModal } from './components/GuideModal'
+import { Wrapped2026Modal } from './components/Wrapped2026Modal'
+import { getWrappedWindowStatus } from './utils/wrapped2026'
 import { EmbedBuilderModal, CodeSvgIcon } from './components/EmbedTodayWidget'
 import { SafeIframe } from './components/SafeIframe'
 import { LazyImage } from './components/LazyImage'
@@ -779,6 +781,18 @@ function App() {
 
   const [isPublishModalOpen, setIsPublishModalOpen] = useState(false)
   const [isGuideModalOpen, setIsGuideModalOpen] = useState(false)
+  const [isWrappedModalOpen, setIsWrappedModalOpen] = useState(false)
+
+  const wrappedStatus = useMemo(() => getWrappedWindowStatus(systemConfig), [systemConfig])
+
+  // Support direct link ?wrapped=2026 during the active two-week window
+  useEffect(() => {
+    if (typeof window === 'undefined') return
+    const params = new URLSearchParams(window.location.search)
+    if (params.get('wrapped') === '2026' && wrappedStatus.isActive) {
+      setIsWrappedModalOpen(true)
+    }
+  }, [wrappedStatus.isActive])
   const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false)
   const [publishingConcert, setPublishingConcert] = useState<Concert | null>(null)
   const [mobileTab, setMobileTab] = useState<'map' | 'list' | 'search' | 'board'>('map')
@@ -969,6 +983,7 @@ function App() {
     isAllModalOpen ||
     isPublishModalOpen ||
     isGuideModalOpen ||
+    isWrappedModalOpen ||
     isSettingsModalOpen ||
     !!updateInfo
   )
@@ -2856,6 +2871,18 @@ function App() {
           )
         })()}
       <header className={view !== 'map' || isSidebarCollapsed ? 'full-width-header' : ''}>
+        {view !== 'login' && wrappedStatus.isActive && (
+          <button
+            className="mobile-wrapped-trigger-btn"
+            type="button"
+            onClick={() => setIsWrappedModalOpen(true)}
+            aria-label="2026 Wrapped"
+            title={lang === 'zh-TW' ? `2026 年度回顧（限時至 ${wrappedStatus.endLabel}）` : '2026 Wrapped'}
+          >
+            <span className="wrapped-header-pulse" />
+            <span>2026 Wrapped</span>
+          </button>
+        )}
         {view !== 'login' && (
           <button
             className="mobile-menu-toggle-btn"
@@ -2900,6 +2927,21 @@ function App() {
         </div>
 
         <div className="header-right">
+          {wrappedStatus.isActive && (
+            <button
+              className="wrapped-header-btn"
+              type="button"
+              onClick={() => setIsWrappedModalOpen(true)}
+              title={
+                lang === 'zh-TW'
+                  ? `2026 年度追星回顧 · 兩週限定至 ${wrappedStatus.endLabel}`
+                  : `2026 Concert Wrapped · Until ${wrappedStatus.endLabel}`
+              }
+            >
+              <span className="wrapped-header-pulse" />
+              <span>2026 Wrapped</span>
+            </button>
+          )}
           <button
             className={`nav-toggle-btn${view === 'map' ? ' active' : ''}`}
             type="button"
@@ -3715,6 +3757,8 @@ function App() {
           onBack={() => setView('map')}
           onOpenConcertDetail={openConcertDetail}
           onOpenAdmin={() => setView('admin')}
+          onOpenWrapped={() => setIsWrappedModalOpen(true)}
+          wrappedStatus={wrappedStatus}
         />
       ) : view === 'admin' && isLoggedIn && currentUser && isAdminUser(currentUser.email) ? (
         <Suspense fallback={<div style={{ padding: '6rem 2rem', textAlign: 'center', color: 'var(--muted)' }}>載入管理後台中...</div>}>
@@ -3731,6 +3775,7 @@ function App() {
               setView('map')
             }}
             onShowToast={showToast}
+            onOpenWrapped={() => setIsWrappedModalOpen(true)}
           />
         </Suspense>
       ) : false ? (
@@ -4391,6 +4436,21 @@ function App() {
       {isGuideModalOpen && (
         <GuideModal onClose={() => setIsGuideModalOpen(false)} />
       )}
+      <Wrapped2026Modal
+        isOpen={isWrappedModalOpen}
+        onClose={() => setIsWrappedModalOpen(false)}
+        concerts={concerts}
+        venues={venues}
+        user={currentUser}
+        windowStatus={wrappedStatus}
+        onPlaySpotifyTrack={(url) => {
+          setMusicBarUrl(url)
+          setIsMusicBarVisible(true)
+          showToast(lang === 'zh-TW' ? '已開啟年度代表曲播放器！' : 'Soundtrack player opened!', 'success')
+        }}
+        onOpenAddConcert={() => openAddModal('2026-12-04', null)}
+        onShowToast={showToast}
+      />
 
       {isSettingsModalOpen && (
         <div className="modal-overlay active" onClick={() => setIsSettingsModalOpen(false)}>
