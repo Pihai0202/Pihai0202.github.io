@@ -1,80 +1,155 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T08:06:25.229185+00:00",
-  "count": 3,
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T01:36:55.875150+00:00",
+  "count": 6,
   "cards": [
     {
-      "id": "kktix-org-c787bc4e-2026-12-10",
+      "id": "kktix-org-e1220e1e-2026-12-11",
       "subtitle": "KKTIX",
       "source_badge": "",
-      "title": "【12/10 18:30 包廂票，限KKTIX購買】日本「63 ANGEL」15周年特別公演",
+      "title": "【12/11 18:30 包廂票，限KKTIX購買】日本「63 ANGEL」15周年特別公演",
       "venue": "TAIPEI WESTAR",
       "venue_id": "",
       "city": "",
       "category": "concert",
-      "background_image": "https://assets.kktix.io/upload_images/596561/3a953117889272a7_medium.jpg",
-      "url": "https://mediaspheretw.kktix.cc/events/c787bc4e",
+      "background_image": "https://assets.kktix.io/upload_images/596565/6fec7f778d9c3f0c_medium.jpg",
+      "url": "https://mediaspheretw.kktix.cc/events/e1220e1e",
       "stub": {
         "badge_text": "今天",
         "is_today": true,
-        "day": "10",
+        "day": "11",
         "year_month": "2026.12"
       },
       "ticket_links": [
         {
           "platform": "kktix",
           "name": "KKTIX",
-          "url": "https://mediaspheretw.kktix.cc/events/c787bc4e"
+          "url": "https://mediaspheretw.kktix.cc/events/e1220e1e"
         }
       ]
     },
     {
-      "id": "tixcraft-26_slowdive-2026-12-10",
-      "subtitle": "拓元售票",
+      "id": "kham-8439461",
+      "subtitle": "寬宏售票",
       "source_badge": "",
-      "title": "Slowdive 2026 Live in Taipei",
-      "venue": "Zepp New Taipei",
-      "venue_id": "zepp-new-taipei",
-      "city": "新北",
+      "title": "三個不老擊敗之人生跑馬燈 LIVE SHOW",
+      "venue": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "city": "台中",
       "category": "concert",
-      "background_image": "https://static.tixcraft.com/images/activity/26_slowdive_9b88d289c430db888a8ed0583d3518cf.png",
-      "url": "https://tixcraft.com/activity/detail/26_slowdive",
+      "background_image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1G67G3R_Large.JPG?v=202612101810",
+      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#",
       "stub": {
         "badge_text": "今天",
         "is_today": true,
-        "day": "10",
+        "day": "11",
         "year_month": "2026.12"
       },
       "ticket_links": [
         {
-          "platform": "tixcraft",
-          "name": "拓元售票",
-          "url": "https://tixcraft.com/activity/detail/26_slowdive"
+          "platform": "kham",
+          "name": "寬宏售票",
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G67G3R#"
         }
       ]
     },
     {
-      "id": "ticketplus-e4617ca616bc0bd1179bcf87d5ab5c8b-8b9e526c1bc028a3f7a8b21fcb43fc19",
-      "subtitle": "遠大售票",
+      "id": "indievox-26_iv043404a-2026-12-11",
+      "subtitle": "iNDIEVOX",
       "source_badge": "",
-      "title": "眼下 Under Eyes x 軟床 gentlebadbad《朋友的房間 tomodachi no heya》",
-      "venue": "女巫店",
-      "venue_id": "witch-house",
-      "city": "台北",
+      "title": "12/11(五)龐克折返跑2026前夜祭",
+      "venue": "迴響音樂藝文展演空間",
+      "venue_id": "",
+      "city": "",
       "category": "concert",
-      "background_image": "https://static.ticketplus.com.tw/event/e4617ca616bc0bd1179bcf87d5ab5c8b/picBigHomeThumbnail_1793931384454.jpeg",
-      "url": "https://ticketplus.com.tw/activity/e4617ca616bc0bd1179bcf87d5ab5c8b",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv043404a_f0a4c9ed292eea3ed6ca31e8e88ed31b.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv043404a",
       "stub": {
         "badge_text": "今天",
         "is_today": true,
-        "day": "10",
+        "day": "11",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv043404a"
+        }
+      ]
+    },
+    {
+      "id": "ticketplus-8c547569ec0844087f59d05b38e802bc-249517665aac295f03d5c44231bc73ab",
+      "subtitle": "遠大售票",
+      "source_badge": "",
+      "title": "2026 VICTON CONCERT [10:NOW] IN TAIPEI（第一場次）",
+      "venue": "CLAPPER STUDIO 台北市中正區市民大道三段2號5樓",
+      "venue_id": "",
+      "city": "",
+      "category": "concert",
+      "background_image": "https://static.ticketplus.com.tw/event/8c547569ec0844087f59d05b38e802bc/picBigHomeThumbnail_1790747955199.jpeg",
+      "url": "https://ticketplus.com.tw/activity/8c547569ec0844087f59d05b38e802bc",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "11",
         "year_month": "2026.12"
       },
       "ticket_links": [
         {
           "platform": "ticketplus",
           "name": "遠大售票",
-          "url": "https://ticketplus.com.tw/activity/e4617ca616bc0bd1179bcf87d5ab5c8b"
+          "url": "https://ticketplus.com.tw/activity/8c547569ec0844087f59d05b38e802bc"
+        }
+      ]
+    },
+    {
+      "id": "ticketplus-524b687dccea5032cae258f54a241239-507e7a3920623b368fbb914696627cf5",
+      "subtitle": "遠大售票",
+      "source_badge": "",
+      "title": "2026 Roving Nation Festival 漂遊者森林音樂祭（三日票）",
+      "venue": "麗寶東區落羽松草原 台中市后里區福容路8號",
+      "venue_id": "",
+      "city": "",
+      "category": "concert",
+      "background_image": "https://static.ticketplus.com.tw/event/524b687dccea5032cae258f54a241239/picBigHomeThumbnail_1792075094224.jpeg",
+      "url": "https://ticketplus.com.tw/activity/524b687dccea5032cae258f54a241239",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "11",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "ticketplus",
+          "name": "遠大售票",
+          "url": "https://ticketplus.com.tw/activity/524b687dccea5032cae258f54a241239"
+        }
+      ]
+    },
+    {
+      "id": "ticketplus-d745d9d95f3d50b581cbbffd677a90ec-2cb654b75a40993339f586b63d241f93",
+      "subtitle": "遠大售票",
+      "source_badge": "",
+      "title": "雪莉曾SHAriTseng｜花式狀態SAVOR：f（23）",
+      "venue": "女巫店",
+      "venue_id": "witch-house",
+      "city": "台北",
+      "category": "concert",
+      "background_image": "https://static.ticketplus.com.tw/event/d745d9d95f3d50b581cbbffd677a90ec/picBigHomeThumbnail_1793790791624.jpeg",
+      "url": "https://ticketplus.com.tw/activity/d745d9d95f3d50b581cbbffd677a90ec",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "11",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "ticketplus",
+          "name": "遠大售票",
+          "url": "https://ticketplus.com.tw/activity/d745d9d95f3d50b581cbbffd677a90ec"
         }
       ]
     }
