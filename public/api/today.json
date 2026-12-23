@@ -1,55 +1,80 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T09:22:04.712684+00:00",
-  "count": 2,
+  "date": "2026-12-24",
+  "updated_at": "2026-12-23T16:45:31.937909+00:00",
+  "count": 3,
   "cards": [
     {
-      "id": "kham-5314151",
-      "subtitle": "寬宏售票",
-      "source_badge": "",
-      "title": "Gaudí: Back to the Origins 高第逝世百年特展",
-      "venue": "全台場館",
-      "venue_id": "unknown",
-      "city": "",
-      "category": "concert",
-      "background_image": "https://imgs2.utiki.com.tw/Data/KHAM/Images/UTK2401/P1I4QNPO_Large.JPG?v=202612221003",
-      "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I4QNPO",
-      "stub": {
-        "badge_text": "今天",
-        "is_today": true,
-        "day": "23",
-        "year_month": "2026.12"
-      },
-      "ticket_links": [
-        {
-          "platform": "kham",
-          "name": "寬宏售票",
-          "url": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I4QNPO"
-        }
-      ]
-    },
-    {
-      "id": "indievox-26_iv042677b-2026-12-23",
+      "id": "indievox-26_iv0429100-2026-12-24",
       "subtitle": "iNDIEVOX",
       "source_badge": "",
-      "title": "HOME 𝗫 傷心欲絕 台北演出",
-      "venue": "台北流行音樂中心",
-      "venue_id": "taipei-music-center",
-      "city": "台北",
+      "title": "Legacy Presents【往事微風】王中平＆江念庭《中意一曲，念念不忘》",
+      "venue": "Legacy Taichung",
+      "venue_id": "legacy-taichung",
+      "city": "台中",
       "category": "concert",
-      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv042677b_2ff7a3ee19c019a61155549a7c585124.jpg",
-      "url": "https://www.indievox.com/activity/detail/26_iv042677b",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv0429100_66426bdfa63aebf8641b9f708bfb2661.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv0429100",
       "stub": {
         "badge_text": "今天",
         "is_today": true,
-        "day": "23",
+        "day": "24",
         "year_month": "2026.12"
       },
       "ticket_links": [
         {
           "platform": "indievox",
           "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/26_iv042677b"
+          "url": "https://www.indievox.com/activity/detail/26_iv0429100"
+        }
+      ]
+    },
+    {
+      "id": "indievox-26_iv042981d-2026-12-24",
+      "subtitle": "iNDIEVOX",
+      "source_badge": "",
+      "title": "魚條《變形》——台北場",
+      "venue": "Revolver",
+      "venue_id": "",
+      "city": "",
+      "category": "concert",
+      "background_image": "https://indievox.static.tixcraft.com/images/activity/26_iv042981d_c0aa181d8d8345e05cc64a2ccb563590.jpg",
+      "url": "https://www.indievox.com/activity/detail/26_iv042981d",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "24",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "indievox",
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/26_iv042981d"
+        }
+      ]
+    },
+    {
+      "id": "ticketplus-2f2ae5c039c77f430d3de0b4ac7b4701-13f84783b71b435a63a15e4d7218e26b",
+      "subtitle": "遠大售票",
+      "source_badge": "",
+      "title": "《聖誕》─ 王欣茹 X 吳思岑 X 林哲安 X 謝博安（12/24）",
+      "venue": "女巫店",
+      "venue_id": "witch-house",
+      "city": "台北",
+      "category": "concert",
+      "background_image": "https://static.ticketplus.com.tw/event/2f2ae5c039c77f430d3de0b4ac7b4701/picBigHomeThumbnail_1793934724815.jpeg",
+      "url": "https://ticketplus.com.tw/activity/2f2ae5c039c77f430d3de0b4ac7b4701",
+      "stub": {
+        "badge_text": "今天",
+        "is_today": true,
+        "day": "24",
+        "year_month": "2026.12"
+      },
+      "ticket_links": [
+        {
+          "platform": "ticketplus",
+          "name": "遠大售票",
+          "url": "https://ticketplus.com.tw/activity/2f2ae5c039c77f430d3de0b4ac7b4701"
         }
       ]
     }
